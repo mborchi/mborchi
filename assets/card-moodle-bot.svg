@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="132" viewBox="0 0 400 132" role="img" aria-label="moodle-discord-bot">
+  <rect x="0.5" y="0.5" width="399" height="131" rx="10" fill="#1a1b27" stroke="#292e42"/>
+  <path fill-rule="evenodd" d="M28.25 22h1.5v2h3.75A2.5 2.5 0 0 1 36 26.5v6a2.5 2.5 0 0 1-2.5 2.5h-9A2.5 2.5 0 0 1 22 32.5v-6A2.5 2.5 0 0 1 24.5 24h3.75v-2ZM25 27.5h2.2v2.2H25v-2.2Zm5.8 0H33v2.2h-2.2v-2.2Zm-4.8 4h6v1h-6v-1Z" fill="#38bdf8"/>
+  <text x="44" y="35" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600">moodle-discord-bot</text>
+  <text x="20" y="62" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">24/7 Discord bot &amp; REST API for Moodle deadlines,</text>
+  <text x="20" y="81" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">class-private alerts, notes sync &amp; /notion export.</text>
+  <circle cx="25" cy="109" r="5" fill="#3572A5"/>
+  <text x="36" y="113" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Python / SQLite</text>
+  <text x="380" y="113" text-anchor="end" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">AGPL-3.0</text>
+</svg>

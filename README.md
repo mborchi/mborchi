@@ -4,17 +4,17 @@
 
 <br />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=540&lines=Java+%26+PHP+Backend+Utilities;HTML5+%C2%B7+XML+%C2%B7+TOML+Workflows;Private+Backups+%26+Open-Source+Fixes" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=560&lines=Python+%C2%B7+Java+%C2%B7+PHP+Backend+%26+Bots;Moodle+REST+APIs+%C2%B7+SQLite+%C2%B7+Automation;HTML5+%C2%B7+XML+%C2%B7+TOML+Workflows" alt="Typing SVG" />
 
 <p>
   Most of my repositories stay private for personal projects and backups.<br />
-  Public repositories gather focused technical guides and occasional open-source adaptations.
+  Public repositories gather automation tools, technical guides, and open-source adaptations.
 </p>
 
 ### Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,php,html,git,github&theme=dark" alt="Java, PHP, HTML5, Git, GitHub" />
+  <img src="https://skillicons.dev/icons?i=py,java,php,html,sqlite,linux,git,github&theme=dark" alt="Python, Java, PHP, HTML5, SQLite, Linux, Git, GitHub" />
 </p>
 
 <p>
@@ -25,10 +25,16 @@
 ### Public Highlights
 
 <p>
+  <a href="https://github.com/mborchi/moodle-discord-bot">
+    <img src="./assets/card-moodle-bot.svg" alt="moodle-discord-bot" width="48%" />
+  </a>
+  &nbsp;
   <a href="https://github.com/mborchi/moodle-rest-api-guide">
     <img src="./assets/card-moodle.svg" alt="moodle-rest-api-guide" width="48%" />
   </a>
-  &nbsp;
+</p>
+
+<p>
   <a href="https://github.com/mborchi/sunbird-canary">
     <img src="./assets/card-sunbird.svg" alt="sunbird-canary" width="48%" />
   </a>
