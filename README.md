@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e293b&height=175&section=header&text=mborchi&fontSize=52&fontColor=f8fafc&desc=Systems%20%E2%80%A2%20Backend%20%E2%80%A2%20Automation%20%26%20AI%20Tooling&descSize=16&descColor=38bdf8&descAlignY=70&fontAlignY=42&animation=fadeIn" width="100%" alt="mborchi header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e293b&height=175&section=header&text=mborchi&fontSize=52&fontColor=f8fafc&desc=Systems%20%E2%80%A2%20Backend%20%E2%80%A2%20Automation%20%E2%80%A2%20AI%20Tooling&descSize=16&descColor=38bdf8&descAlignY=70&fontAlignY=42&animation=fadeIn" width="100%" alt="mborchi header" />
 
 <br />
 
