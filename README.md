@@ -37,6 +37,14 @@
 ### Activity
 
 <p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mborchi/mborchi/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mborchi/mborchi/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/mborchi/mborchi/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</p>
+
+<p>
   <img src="https://streak-stats.demolab.com?user=mborchi&theme=tokyonight&hide_border=true&background=1a1b27&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" alt="GitHub Streak" />
 </p>
 
